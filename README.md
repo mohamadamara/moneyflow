@@ -38,7 +38,7 @@ CSV, switch months, toggle dark mode, etc.
 1. Create a free project at <https://supabase.com>.
 2. In **SQL Editor**, paste all of **`supabase/setup.sql`** and press **Run**.
 3. In **Authentication → URL Configuration**, set **Site URL** to the app's address
-   (for example `https://moneyflow-main.vercel.app`).
+   (for example `https://your-app.vercel.app`).
 4. Put the project URL and the `anon` public key in the hosting env (or `.env.local`):
    ```
    NEXT_PUBLIC_SUPABASE_URL=...
